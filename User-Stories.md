@@ -1,0 +1,27 @@
+## Users
+
+* Administrator
+* User
+
+## User
+* Read user chirps
+* Sign Up
+* Log In
+* CRUD ops on his own chirps (chirps include text and photos)
+* Follow other users
+* Repost other user chirps
+* Add likes on chirps
+* Log Out
+
+## Administrator
+* Read user chirps
+* Log In
+* CRUD ops on all chirps (chirps include text and photos)
+* CRUD ops on other users
+* Follow other users
+* Repost other user chirps
+* Add likes on chirps
+* Log Out
+
+## User Stories
+// TODO
