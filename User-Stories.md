@@ -25,4 +25,8 @@
 * Log Out
 
 ## User Stories
-// TODO
+As a <user> I want to <Sign Up> So that <I can creat an account and Log In to Chirper system.> 
+As a <user> I want <to read other user's chirs and write my own  > So that <>
+As a <user> I want <support the same tho> So that <> 
+As a <user> I want <> So that <> 
+//todo
