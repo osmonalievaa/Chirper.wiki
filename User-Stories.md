@@ -25,8 +25,8 @@
 * Log Out
 
 ## User Stories
-As a <user> I want to Sign Up So that I can create an account and Log In to Chirper system.
-As a <user> I want to read other user's chirps and (CRUD) my own So that I can fully use this app.
-As a <user> I want to have ability to follow other users if I like reading their chirps So that I will not miss something interesting. 
-As a <user> I want to have  So that <> 
+* As a user I want to Sign Up So that I can create an account and Log In to Chirper system.
+* As a user I want to read other user's chirps and (CRUD) my own So that I can fully use this app.
+* As a user I want to have ability to follow other users if I like reading their chirps So that I will not miss something interesting. 
+* As a user I want <>  So that <> 
 //todo
